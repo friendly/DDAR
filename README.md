@@ -1,6 +1,20 @@
 # DDAR
 Development for the **Discrete Data Analysis with R** web site
 
+## Static build ##
+
+The site no longer needs PHP on the server. To build it as static pages, with the same addresses:
+
+``` bash
+python3 build.py        # writes dist/
+```
+
+This needs only Python 3.8+. It uses `index.php` as the page template, and stops with an error
+if a local link or image is missing. Bootstrap 3.3.6 (the minified files) is included in the repo.
+See the notes at the top of `build.py` for how the host should serve `dist/`.
+
+The rest of this file describes the original PHP setup, which still works.
+
 ## Requirements ##
 
 PHP 5.3.10 or greater (5.4+ preferred)

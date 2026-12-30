@@ -10,3 +10,7 @@ DDAR.Rproj
 scripts/bootstrap/*
 styles/bootstrap/*
 vendor/
+!scripts/bootstrap/bootstrap.min.js
+!styles/bootstrap/bootstrap.min.css
+!styles/bootstrap/bootstrap-theme.min.css
+dist/
